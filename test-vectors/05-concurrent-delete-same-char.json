@@ -1,0 +1,14 @@
+{
+  "name": "05-concurrent-delete-same-char",
+  "description": "A types 'hello'; A and B both delete the first 'l' at the same time (two identical delete ops).",
+  "ops": [
+    {"type":"insert","id":{"counter":1,"siteId":"A"},"afterId":{"counter":0,"siteId":""},"ch":"h"},
+    {"type":"insert","id":{"counter":2,"siteId":"A"},"afterId":{"counter":1,"siteId":"A"},"ch":"e"},
+    {"type":"insert","id":{"counter":3,"siteId":"A"},"afterId":{"counter":2,"siteId":"A"},"ch":"l"},
+    {"type":"insert","id":{"counter":4,"siteId":"A"},"afterId":{"counter":3,"siteId":"A"},"ch":"l"},
+    {"type":"insert","id":{"counter":5,"siteId":"A"},"afterId":{"counter":4,"siteId":"A"},"ch":"o"},
+    {"type":"delete","targetId":{"counter":3,"siteId":"A"}},
+    {"type":"delete","targetId":{"counter":3,"siteId":"A"}}
+  ],
+  "expectedText": "helo"
+}

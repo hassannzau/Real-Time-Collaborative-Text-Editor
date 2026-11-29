@@ -1,0 +1,10 @@
+{
+  "name": "01-sequential-typing",
+  "description": "Site A types 'abc' from left to right.",
+  "ops": [
+    {"type":"insert","id":{"counter":1,"siteId":"A"},"afterId":{"counter":0,"siteId":""},"ch":"a"},
+    {"type":"insert","id":{"counter":2,"siteId":"A"},"afterId":{"counter":1,"siteId":"A"},"ch":"b"},
+    {"type":"insert","id":{"counter":3,"siteId":"A"},"afterId":{"counter":2,"siteId":"A"},"ch":"c"}
+  ],
+  "expectedText": "abc"
+}

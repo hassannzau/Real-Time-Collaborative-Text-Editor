@@ -1,0 +1,11 @@
+{
+  "name": "06-concurrent-words-no-interleaving",
+  "description": "A types 'ab' and B types 'xy', both at the start of an empty document at the same time. Each word stays together; B's word starts with the bigger id so it comes first.",
+  "ops": [
+    {"type":"insert","id":{"counter":1,"siteId":"A"},"afterId":{"counter":0,"siteId":""},"ch":"a"},
+    {"type":"insert","id":{"counter":2,"siteId":"A"},"afterId":{"counter":1,"siteId":"A"},"ch":"b"},
+    {"type":"insert","id":{"counter":1,"siteId":"B"},"afterId":{"counter":0,"siteId":""},"ch":"x"},
+    {"type":"insert","id":{"counter":2,"siteId":"B"},"afterId":{"counter":1,"siteId":"B"},"ch":"y"}
+  ],
+  "expectedText": "xyab"
+}

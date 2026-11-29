@@ -1,0 +1,9 @@
+{
+  "name": "02-concurrent-insert-at-start",
+  "description": "A and B both insert at the start of an empty document at the same time. Same counter, so the bigger siteId (B) comes first.",
+  "ops": [
+    {"type":"insert","id":{"counter":1,"siteId":"A"},"afterId":{"counter":0,"siteId":""},"ch":"A"},
+    {"type":"insert","id":{"counter":1,"siteId":"B"},"afterId":{"counter":0,"siteId":""},"ch":"B"}
+  ],
+  "expectedText": "BA"
+}

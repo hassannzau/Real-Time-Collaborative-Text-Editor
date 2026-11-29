@@ -1,0 +1,12 @@
+{
+  "name": "04-insert-after-tombstone",
+  "description": "A types 'abc' and deletes 'b'; B concurrently inserts X after 'b'. The tombstone keeps its place, so X still lands between a and c.",
+  "ops": [
+    {"type":"insert","id":{"counter":1,"siteId":"A"},"afterId":{"counter":0,"siteId":""},"ch":"a"},
+    {"type":"insert","id":{"counter":2,"siteId":"A"},"afterId":{"counter":1,"siteId":"A"},"ch":"b"},
+    {"type":"insert","id":{"counter":3,"siteId":"A"},"afterId":{"counter":2,"siteId":"A"},"ch":"c"},
+    {"type":"delete","targetId":{"counter":2,"siteId":"A"}},
+    {"type":"insert","id":{"counter":4,"siteId":"B"},"afterId":{"counter":2,"siteId":"A"},"ch":"X"}
+  ],
+  "expectedText": "aXc"
+}

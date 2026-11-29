@@ -1,0 +1,11 @@
+{
+  "name": "03-concurrent-insert-in-middle",
+  "description": "Document is 'ac'. A inserts x and B inserts y, both right after 'a', at the same time. (3,B) > (3,A), so y comes first.",
+  "ops": [
+    {"type":"insert","id":{"counter":1,"siteId":"A"},"afterId":{"counter":0,"siteId":""},"ch":"a"},
+    {"type":"insert","id":{"counter":2,"siteId":"A"},"afterId":{"counter":1,"siteId":"A"},"ch":"c"},
+    {"type":"insert","id":{"counter":3,"siteId":"A"},"afterId":{"counter":1,"siteId":"A"},"ch":"x"},
+    {"type":"insert","id":{"counter":3,"siteId":"B"},"afterId":{"counter":1,"siteId":"A"},"ch":"y"}
+  ],
+  "expectedText": "ayxc"
+}

@@ -1,0 +1,32 @@
+# ---------- Java / Maven ----------
+target/
+!.mvn/wrapper/maven-wrapper.jar
+*.class
+hs_err_pid*
+.jqwik-database
+
+# ---------- Node / Vite ----------
+node_modules/
+dist/
+dist-ssr/
+coverage/
+*.local
+npm-debug.log*
+playwright-report/
+test-results/
+
+# ---------- IDEs ----------
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.classpath
+.project
+.settings/
+
+# ---------- OS / secrets ----------
+.DS_Store
+.env
+.env.*
+*.log

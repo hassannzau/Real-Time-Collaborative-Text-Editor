@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Top-level project file. It only groups the parts of the project so IDEs (IntelliJ) show:
+
+    Real-Time-Collaborative-Text-Editor
+    ├── backend    (Java / Spring Boot, a Maven module)
+    ├── frontend   (React / TypeScript, built with npm, not Maven)
+    └── test-vectors
+
+  The real build settings are in backend/pom.xml and frontend/package.json.
+-->
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>com.collab</groupId>
+    <artifactId>real-time-collaborative-text-editor</artifactId>
+    <version>0.0.1-SNAPSHOT</version>
+    <packaging>pom</packaging>
+    <name>Real-Time-Collaborative-Text-Editor</name>
+
+    <modules>
+        <module>backend</module>
+    </modules>
+</project>

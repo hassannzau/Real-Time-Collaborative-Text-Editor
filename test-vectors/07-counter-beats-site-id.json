@@ -1,0 +1,11 @@
+{
+  "name": "07-counter-beats-site-id",
+  "description": "A typed and deleted 'p', then inserts q at the start with counter 2. B concurrently inserts r at the start with counter 1. Counter is compared first, so (2,A) > (1,B) even though B > A.",
+  "ops": [
+    {"type":"insert","id":{"counter":1,"siteId":"A"},"afterId":{"counter":0,"siteId":""},"ch":"p"},
+    {"type":"delete","targetId":{"counter":1,"siteId":"A"}},
+    {"type":"insert","id":{"counter":2,"siteId":"A"},"afterId":{"counter":0,"siteId":""},"ch":"q"},
+    {"type":"insert","id":{"counter":1,"siteId":"B"},"afterId":{"counter":0,"siteId":""},"ch":"r"}
+  ],
+  "expectedText": "qr"
+}
